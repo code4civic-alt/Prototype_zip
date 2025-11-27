@@ -1,0 +1,178 @@
+{
+  "hash": "82d7b1df",
+  "configHash": "a9abe3eb",
+  "lockfileHash": "83a6b103",
+  "browserHash": "07479cbd",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "b0685c1b",
+      "needsInterop": true
+    },
+    "@radix-ui/react-dialog@1.1.6": {
+      "src": "../../@radix-ui/react-dialog/dist/index.mjs",
+      "file": "@radix-ui_react-dialog@1__1__6.js",
+      "fileHash": "679ef3c5",
+      "needsInterop": false
+    },
+    "@radix-ui/react-label@2.1.2": {
+      "src": "../../@radix-ui/react-label/dist/index.mjs",
+      "file": "@radix-ui_react-label@2__1__2.js",
+      "fileHash": "ffdb88f0",
+      "needsInterop": false
+    },
+    "@radix-ui/react-select@2.1.6": {
+      "src": "../../@radix-ui/react-select/dist/index.mjs",
+      "file": "@radix-ui_react-select@2__1__6.js",
+      "fileHash": "9b9b1a4f",
+      "needsInterop": false
+    },
+    "@radix-ui/react-slot@1.1.2": {
+      "src": "../../@radix-ui/react-slot/dist/index.mjs",
+      "file": "@radix-ui_react-slot@1__1__2.js",
+      "fileHash": "65ea4342",
+      "needsInterop": false
+    },
+    "class-variance-authority@0.7.1": {
+      "src": "../../class-variance-authority/dist/index.mjs",
+      "file": "class-variance-authority@0__7__1.js",
+      "fileHash": "4ef85fe3",
+      "needsInterop": false
+    },
+    "clsx": {
+      "src": "../../clsx/dist/clsx.mjs",
+      "file": "clsx.js",
+      "fileHash": "a052be4e",
+      "needsInterop": false
+    },
+    "firebase/app": {
+      "src": "../../firebase/app/dist/esm/index.esm.js",
+      "file": "firebase_app.js",
+      "fileHash": "9bfd4fac",
+      "needsInterop": false
+    },
+    "firebase/firestore": {
+      "src": "../../firebase/firestore/dist/esm/index.esm.js",
+      "file": "firebase_firestore.js",
+      "fileHash": "830ddbce",
+      "needsInterop": false
+    },
+    "firebase/storage": {
+      "src": "../../firebase/storage/dist/esm/index.esm.js",
+      "file": "firebase_storage.js",
+      "fileHash": "35cb615d",
+      "needsInterop": false
+    },
+    "leaflet": {
+      "src": "../../leaflet/dist/leaflet-src.js",
+      "file": "leaflet.js",
+      "fileHash": "886c0607",
+      "needsInterop": true
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "2a1ec100",
+      "needsInterop": false
+    },
+    "lucide-react@0.487.0": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react@0__487__0.js",
+      "fileHash": "97c5d1d0",
+      "needsInterop": false
+    },
+    "next-themes@0.4.6": {
+      "src": "../../next-themes/dist/index.mjs",
+      "file": "next-themes@0__4__6.js",
+      "fileHash": "62738d5d",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "95ec62ec",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "7a6182c6",
+      "needsInterop": true
+    },
+    "react-leaflet": {
+      "src": "../../react-leaflet/lib/index.js",
+      "file": "react-leaflet.js",
+      "fileHash": "9f06ea71",
+      "needsInterop": false
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "bd271fab",
+      "needsInterop": true
+    },
+    "recharts": {
+      "src": "../../recharts/es6/index.js",
+      "file": "recharts.js",
+      "fileHash": "f08b424d",
+      "needsInterop": false
+    },
+    "sonner": {
+      "src": "../../sonner/dist/index.mjs",
+      "file": "sonner.js",
+      "fileHash": "7a30586a",
+      "needsInterop": false
+    },
+    "sonner@2.0.3": {
+      "src": "../../sonner/dist/index.mjs",
+      "file": "sonner@2__0__3.js",
+      "fileHash": "98a9d45e",
+      "needsInterop": false
+    },
+    "tailwind-merge": {
+      "src": "../../tailwind-merge/dist/bundle-mjs.mjs",
+      "file": "tailwind-merge.js",
+      "fileHash": "a1d560cd",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-C3P3YZLA": {
+      "file": "chunk-C3P3YZLA.js"
+    },
+    "chunk-36P7P5FI": {
+      "file": "chunk-36P7P5FI.js"
+    },
+    "chunk-O5VLWSYF": {
+      "file": "chunk-O5VLWSYF.js"
+    },
+    "chunk-U7P2NEEE": {
+      "file": "chunk-U7P2NEEE.js"
+    },
+    "chunk-NB5XPDZT": {
+      "file": "chunk-NB5XPDZT.js"
+    },
+    "chunk-XUL3O3QG": {
+      "file": "chunk-XUL3O3QG.js"
+    },
+    "chunk-NGKDGOWI": {
+      "file": "chunk-NGKDGOWI.js"
+    },
+    "chunk-K23GC2QC": {
+      "file": "chunk-K23GC2QC.js"
+    },
+    "chunk-TLMPZXCM": {
+      "file": "chunk-TLMPZXCM.js"
+    },
+    "chunk-6PXSGDAH": {
+      "file": "chunk-6PXSGDAH.js"
+    },
+    "chunk-DRWLMN53": {
+      "file": "chunk-DRWLMN53.js"
+    },
+    "chunk-G3PMV62Z": {
+      "file": "chunk-G3PMV62Z.js"
+    }
+  }
+}
